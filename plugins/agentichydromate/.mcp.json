@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "agentichydromate": { "type": "http", "url": "https://hydro.ai4wa.com/api/mcp" }
+  }
+}

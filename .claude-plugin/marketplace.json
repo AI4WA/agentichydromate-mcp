@@ -1,0 +1,14 @@
+{
+  "name": "ai4wa",
+  "owner": { "name": "AI4WA", "url": "https://ai4wa.com" },
+  "metadata": { "description": "AI4WA's plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "agentichydromate",
+      "source": "./plugins/agentichydromate",
+      "description": "AgenticHydroMate's MCP server: basins, streamflow models, ungauged flow estimates and Australian water data.",
+      "category": "science",
+      "homepage": "https://hydro.ai4wa.com/developers"
+    }
+  ]
+}

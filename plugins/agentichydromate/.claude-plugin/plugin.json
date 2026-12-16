@@ -1,0 +1,10 @@
+{
+  "name": "agentichydromate",
+  "version": "1.0.0",
+  "description": "AgenticHydroMate's MCP server: basins, streamflow models, ungauged flow estimates and Australian water data.",
+  "author": { "name": "AI4WA", "url": "https://ai4wa.com" },
+  "homepage": "https://hydro.ai4wa.com/developers",
+  "repository": "https://github.com/AI4WA/agentichydromate-mcp",
+  "license": "MIT",
+  "keywords": ["hydrology", "streamflow", "groundwater", "water", "australia", "mcp"]
+}
